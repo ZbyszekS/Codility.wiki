@@ -1,1 +1,1 @@
-Wiki do projektu Codility
+nie to o iterations miało być
