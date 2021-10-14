@@ -1,0 +1,1 @@
+To strona o lekcji 1 iterations
