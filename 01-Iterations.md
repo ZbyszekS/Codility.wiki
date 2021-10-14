@@ -4,7 +4,7 @@ A ti bastbeoa linia
 
 ## BinaryGap
 ### Main points:
-#1 - You need to convert **int **to form of zeros and ones, 
+#1 - You need to convert **int** to form of zeros and ones, 
 that can be done by:
 * `Integer.toString(N, 2)`
 * `Integer.toBinaryString(N);`
