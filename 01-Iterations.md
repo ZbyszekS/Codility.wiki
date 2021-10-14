@@ -10,11 +10,10 @@ that can be done by:
 * `Integer.toBinaryString(N);`
 
 
-#2 - It's better to convert string of '0' and '1' to array of chars
-
--- that can be done by: `s.toCharArray();`
+#2 - It's better to convert string of '0' and '1' to array of chars, that can be done by: 
+* `s.toCharArray();`
 
 
 #3 - You need to count zeros between ones which is trivial
 
-Kod jest {[TUT](https://github.com/ZbyszekS/Codility/blob/master/Lesson01_Iterations/BinaryGap.java)}
+The code is {[HERE](https://github.com/ZbyszekS/Codility/blob/master/Lesson01_Iterations/BinaryGap.java)}
